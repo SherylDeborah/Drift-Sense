@@ -1,0 +1,3 @@
+python -m pip install -r requirements.txt
+python dataset_generator.py --cases 30 --out generated_data
+python localization.py --data generated_data --output results/results.csv
